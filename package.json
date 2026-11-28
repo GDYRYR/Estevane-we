@@ -9,16 +9,17 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@vercel/speed-insights": "^2.1.1",
     "next": "13.5.6",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "thum.io": "^1.0.0"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
-    "@types/react": "^18.0.0",
     "@tailwindcss/forms": "^0.5.6",
     "@tailwindcss/typography": "^0.5.10",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
     "autoprefixer": "^10.4.17",
     "eslint": "^8.49.0",
     "eslint-config-next": "13.5.6",
